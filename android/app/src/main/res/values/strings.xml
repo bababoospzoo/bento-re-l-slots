@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bento Re LSlots</string>
+    <string name="app_title">BENTO REEL SLOTS</string>
+
+    <string name="splash_subtitle">SWAP THE GRID · UNLOCK THE STORY</string>
+    <string name="splash_loading">LOADING GRID</string>
+
+    <string name="disclaimer">FICTION · NO WAGERS · NO REAL MONEY</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="story_map">STORY MAP</string>
+    <string name="rules">RULES</string>
+    <string name="rules_sub">HOW TO SWAP</string>
+    <string name="settings">SETTINGS</string>
+    <string name="roll_grid">ROLL GRID</string>
+    <string name="hint">HINT</string>
+    <string name="hint_cost">NEEDS 20</string>
+    <string name="resume">RESUME</string>
+    <string name="close">CLOSE</string>
+
+    <string name="label_nodes">NODES</string>
+    <string name="label_best">BEST SIGNAL</string>
+    <string name="label_moves">MOVES</string>
+    <string name="label_signal">SIGNAL</string>
+    <string name="label_objectives">OBJECTIVES</string>
+    <string name="label_chain">BEST CHAIN</string>
+    <string name="label_charge">CHARGE</string>
+    <string name="label_stability">STABILITY</string>
+
+    <string name="format_node">NODE %1$d · %2$s</string>
+    <string name="format_fraction">%1$d/%2$d</string>
+    <string name="format_chain">x%1$d</string>
+    <string name="format_settings_summary">%1$s · %2$s · %3$s</string>
+    <string name="format_last_fragment">LAST FRAGMENT · %1$s</string>
+    <string name="format_locked_node">LOCKED · CLEAR NODE %1$d</string>
+    <string name="format_node_index">%1$d</string>
+
+    <string name="empty_fragments">NO FRAGMENTS DECODED YET</string>
+    <string name="node_first_hint">THE SIGNAL IS WEAK HERE</string>
+    <string name="node_current_hint">CURRENT NODE · CLEAR IT TO DECODE</string>
+    <string name="story_map_hint">TAP AN OPEN NODE TO PLAY IT</string>
+
+    <string name="marks_on">MARKS ON</string>
+    <string name="marks_off">MARKS OFF</string>
+    <string name="motion_full">MOTION FULL</string>
+    <string name="motion_low">MOTION LOW</string>
+    <string name="hints_on">HINTS ON</string>
+    <string name="hints_off">HINTS OFF</string>
+
+    <string name="control_hint">TAP TWO NEIGHBOURS TO SWAP</string>
+    <string name="surge_ready">SURGE READY</string>
+    <string name="toast_reflow">GRID REFLOWED · NO MOVES LEFT ON BOARD</string>
+    <string name="toast_node_locked">NODE LOCKED</string>
+    <string name="toast_move_refund">+1 MOVE</string>
+
+    <string name="verdict_unlocked">NODE UNLOCKED</string>
+    <string name="verdict_jammed">REEL JAMMED</string>
+    <string name="verdict_destabilized">GRID DESTABILIZED</string>
+    <string name="result_loss_subtitle">THE GRID HELD · THE STORY DID NOT MOVE</string>
+
+    <string name="symbol_prism">PRISM</string>
+    <string name="symbol_coil">COIL</string>
+    <string name="symbol_key">KEY</string>
+    <string name="symbol_bloom">BLOOM</string>
+    <string name="symbol_rune">RUNE</string>
+
+    <string name="mark_prism">P</string>
+    <string name="mark_coil">C</string>
+    <string name="mark_key">K</string>
+    <string name="mark_bloom">B</string>
+    <string name="mark_rune">R</string>
+
+    <string name="objective_collect">CLEAR %1$d %2$s</string>
+    <string name="objective_shape">MAKE %1$d SHAPE CLEARS</string>
+    <string name="objective_chain">CHAIN A x%1$d CASCADE</string>
+    <string name="objective_path">IGNITE %1$d REELS</string>
+
+    <string name="pause_title">GRID PAUSED</string>
+    <string name="how_to_title">HOW TO SWAP</string>
+    <string name="how_to_1">1 · TAP TWO NEIGHBOURS TO SWAP THEM</string>
+    <string name="how_to_2">2 · LINE UP THREE OR MORE OF ONE SYMBOL</string>
+    <string name="how_to_3">3 · COMPACT SHAPES IGNITE A WHOLE REEL</string>
+    <string name="how_to_4">4 · CLEAR THE OBJECTIVES BEFORE THE MOVES RUN OUT</string>
+
+    <string name="setting_marks">SYMBOL MARKS</string>
+    <string name="setting_motion">REDUCED MOTION</string>
+    <string name="setting_hints">HINT ASSIST</string>
+
+    <string name="node_1_name">COLD RELAY</string>
+    <string name="node_2_name">DEAD CHANNEL</string>
+    <string name="node_3_name">SPLIT FEED</string>
+    <string name="node_4_name">NIGHT BAND</string>
+    <string name="node_5_name">GHOST CARRIER</string>
+    <string name="node_6_name">MIRROR LOOP</string>
+    <string name="node_7_name">LAST UPLINK</string>
+    <string name="node_8_name">WIDE SIGNAL</string>
+
+    <string name="node_1_fragment">The relay still hums. Someone kept it warm.</string>
+    <string name="node_2_fragment">Static with a rhythm. Rhythm means intent.</string>
+    <string name="node_3_fragment">Two feeds, one voice, counted in reverse.</string>
+    <string name="node_4_fragment">The band wakes at dusk and asks for a name.</string>
+    <string name="node_5_fragment">A carrier wave with nobody behind it. Nobody yet.</string>
+    <string name="node_6_fragment">The loop repeats your own echo back at you.</string>
+    <string name="node_7_fragment">One uplink left. It answers before you knock.</string>
+    <string name="node_8_fragment">The whole grid answers as one. The story is yours.</string>
+
+    <string name="cd_logo">Grid emblem</string>
+    <string name="cd_rules">Rules</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_board_background">Neon grid backdrop</string>
+    <string name="a11y_stability">Stability %1$d of %2$d</string>
+    <string name="a11y_selected">Selected</string>
+    <string name="a11y_idle">Idle</string>
+    <string name="a11y_locked">Locked</string>
+    <string name="a11y_unlocked">Unlocked</string>
+    <string name="a11y_disabled_moves">Disabled, not enough moves</string>
+    <string name="a11y_disabled_charge">Disabled, not enough charge</string>
+    <string name="a11y_on">On</string>
+    <string name="a11y_off">Off</string>
+</resources>
